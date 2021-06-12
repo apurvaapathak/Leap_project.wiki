@@ -2,6 +2,7 @@ As a student, I have always struggled to find everything I need at one place (ap
 guidance and a lot more. 
 
 **SOLUTION**
+
 The solution to get everything accessible to school/college students, is to create an app which will help them to have a one-stop app for everything they would require to make their student life easier. It will be student oriented app for students all over the country. The features would include - 
 1. Notes sharing by the students, where the modification will be made by their peers.
 2. Peer mentoring
